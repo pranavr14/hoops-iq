@@ -13,7 +13,7 @@ ASSET_URL = (
     "https://github.com/pranavr14/hoops-iq/releases/download/"
     "hoops-iq-runtime-v2/hoops-iq-runtime-v2.zip"
 )
-EXPECTED_SHA256 = "5276a867878d89675dbf4e195eb9ccead93a19bb99497baf7fb76e70c9477d31"
+EXPECTED_SHA256 = "9a51333445f0a13decc54d290dce725b78b4c5dd66bda1a2000e562557285d37"
 EXPECTED_FILES = {
     "data/player_game_logs_2025_27.csv",
     "models/artifacts/points_model_v2.joblib",
